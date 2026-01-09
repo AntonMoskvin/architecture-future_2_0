@@ -1,0 +1,6 @@
+yc_token            = "y0__xCdnqwFGMHdEyCowKSBFqpZwAdvCl77oSDHMzILD2I5Bq7-"
+yc_cloud_id         = "b1gs856i9v06cq3dkjqv"
+yc_folder_id        = "b1g7nei2fjmjt43ivdn1"
+db_username         = "future20_user"
+db_password         = "SecurePass123!"
+ssh_public_key_path = "id_rsa.pub"
